@@ -1,73 +1,43 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
-# dependencies
-/node_modules
+# PHP dependencies
+api/vendor/
 /vendor
-/app/api/vendor
+/node_modules
 
-# next.js
+# Claude Code local settings
+.claude/
+
+# Frontend source (separate repo, not part of deployment)
+frontend/
+
+# Sensitive config (use api/config.php.template instead)
+api/config.php
+app/api/config.php
+
+# Storage / uploads (runtime generated files)
+api/storage/invoices/
+api/uploads/
+storage/
+uploads/
+
+# Next.js build artifacts
 /.next/
 /out/
-
-# production
 /build
 
-# debug
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.pnpm-debug.log*
-
-# logs
-*.log
-api.log
-next.log
-php.log
-
-# env files (SECURITY: Never commit environment variables)
+# Env files (never commit credentials)
 .env*
 !.env.example
 
-# database credentials (SECURITY: config.php contains credentials)
-app/api/config.php
+# Logs
+api/error_log
+*.log
 
-# vercel
-.vercel
-
-# typescript
-*.tsbuildinfo
-next-env.d.ts
-
-# IDE / Editor
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-.DS_Store
-
-# PHP
-composer.phar
-composer.lock
-
-# Build artifacts
-out.zip
-
-# Storage / Uploads
-storage/
-uploads/
-/public/uploads
-
-# Testing
-coverage/
-.phpunit.result.cache
-
-# OS
+# OS files
 .DS_Store
 Thumbs.db
 Desktop.ini
 
-# Temporary files
+# Temp
 *.tmp
 *.temp
 .cache/
